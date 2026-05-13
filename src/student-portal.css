@@ -1,0 +1,150 @@
+.playlist-picker-hero {
+  background: linear-gradient(135deg,#111827,#2563eb);
+  border-radius: 12px;
+  color: white;
+  padding: 20px;
+  box-shadow: 0 12px 28px rgba(15,23,42,0.18);
+}
+
+.playlist-picker-hero h2 {
+  margin-bottom: 8px;
+}
+
+.playlist-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 14px;
+}
+
+.playlist-picker-card {
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  color: #111827;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(15,23,42,0.08);
+  transition: 0.25s ease;
+}
+
+.playlist-picker-card:hover {
+  border-color: #2563eb;
+  transform: translateY(-3px);
+}
+
+.playlist-picker-card span {
+  font-weight: 700;
+}
+
+.playlist-picker-card strong {
+  color: #2563eb;
+}
+
+.styled-list,
+.question-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+  padding-left: 0 !important;
+  list-style: none;
+}
+
+.styled-list li,
+.question-list li {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.question-list li {
+  display: grid;
+  gap: 8px;
+}
+
+.question-list a,
+.playlist-list a {
+  color: #2563eb;
+  font-weight: 650;
+}
+
+.playlist-list {
+  list-style: none;
+  padding-left: 0 !important;
+}
+
+.playlist-list li + li {
+  margin-top: 10px;
+}
+
+.playlist-list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.lesson-number {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.profile-grid p {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: grid;
+  gap: 4px;
+}
+
+.profile-grid span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.profile-grid strong {
+  color: #111827;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 720px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-toast-stack {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .student-toast {
+    min-width: 0;
+  }
+}
